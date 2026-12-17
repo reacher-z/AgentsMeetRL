@@ -1115,6 +1115,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 - [Harness Scaling](https://arxiv.org/abs/2610.29458) (RUCAIBox — repo is README-only)
 - [MAI-Gym](https://arxiv.org/abs/2610.20939) (Tongyi-MAI — framework source "coming soon")
 - [ToolSpace](https://arxiv.org/abs/2611.05036) (environments/benchmark released, no RL training scripts)
+- [S3Gym](https://arxiv.org/abs/2608.31100) (multi-turn agent evaluation in seven text games, paper and interactive results available)
 - [CUA-Master](https://arxiv.org/abs/2611.03126) (data/runtime + SFT prep only; RL not released)
 - [RUBAS](https://arxiv.org/abs/2606.04051) (THU-CoAI — stage-1 data & simulated tool envs only)
 - [CodeLift](https://arxiv.org/abs/2610.17224) (WIP; trainer needs a user-supplied sandbox backend)
