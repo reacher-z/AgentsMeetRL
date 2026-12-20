@@ -1112,6 +1112,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 | [TextWorld](https://github.com/microsoft/TextWorld) | <img src="https://img.shields.io/github/stars/microsoft/TextWorld?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2018.6 | Microsoft Research | TextGame |
 
 ## Under Review/Waiting for Open Source
+- [IQuest-Q1](https://arxiv.org/abs/2610.30949) (IQuest — 320B/15B MoE agentic CLI model post-trained with multi-scaffold RL & MOPD; weights and deployment docs released, no RL training code)
 - [Harness Scaling](https://arxiv.org/abs/2610.29458) (RUCAIBox — repo is README-only)
 - [MAI-Gym](https://arxiv.org/abs/2610.20939) (Tongyi-MAI — framework source "coming soon")
 - [ToolSpace](https://arxiv.org/abs/2611.05036) (environments/benchmark released, no RL training scripts)
